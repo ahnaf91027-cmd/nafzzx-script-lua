@@ -1,0 +1,2 @@
+# nafzzx-script-lua
+nafzzxlua
